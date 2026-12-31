@@ -21,7 +21,6 @@ insmod $module_path/exfat.ko
 insmod $module_path/mmi_annotate.ko
 insmod $module_path/mmi_info.ko
 insmod $module_path/mmi_sys_temp.ko
-insmod $module_path/moto_f_usbnet.ko
 insmod $module_path/qpnp-power-on-mmi.ko
 insmod $module_path/qpnp_adaptive_charge.ko
 
